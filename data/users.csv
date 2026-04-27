@@ -1,0 +1,4 @@
+username,password,role,expected_url
+testuser1,Password@1,standard,/dashboard
+testuser2,Password@2,standard,/dashboard
+adminuser,AdminPass@1,admin,/admin/dashboard

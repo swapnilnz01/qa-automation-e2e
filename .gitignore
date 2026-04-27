@@ -1,0 +1,23 @@
+# Secrets - NEVER commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Test artifacts
+reports/*.html
+reports/*.png
+reports/videos/
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
